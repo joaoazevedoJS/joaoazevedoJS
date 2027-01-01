@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=7%2B+years+building+scalable+systems;Video+platform+processing+PBs+monthly;64%25+faster+first-frame+load+time;I+don%27t+just+write+code%2C;I+solve+real+problems!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=8%2B+years+building+scalable+systems;Video+platform+processing+PBs+monthly;64%25+faster+first-frame+load+time;I+don%27t+just+write+code%2C;I+solve+real+problems!)](https://git.io/typing-svg)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## About me
 
-Software Engineer with **<!--YEARS_OF_EXPERIENCE-->7+<!--/YEARS_OF_EXPERIENCE--> years of experience** helping organizations develop scalable, high-performance solutions that generate business value. Currently leading video player development at [VTurb](https://vturb.com.br/), building a custom video platform that processes thousands of petabytes of data monthly.
+Software Engineer with **<!--YEARS_OF_EXPERIENCE-->8+<!--/YEARS_OF_EXPERIENCE--> years of experience** helping organizations develop scalable, high-performance solutions that generate business value. Currently leading video player development at [VTurb](https://vturb.com.br/), building a custom video platform that processes thousands of petabytes of data monthly.
 
 Previously built proofs-of-concept for VTEX and Shopify that contributed to multi-million dollar acquisition offers, and delivered international e-commerce projects for brands like Dengo Europe, Yamamay, and Carpisa.
 
@@ -48,7 +48,7 @@ Previously built proofs-of-concept for VTEX and Shopify that contributed to mult
 
 ## Experience
 
-🎬 **Video Player Specialist & Lead** · VTurb · <!--VTURB_YEARS-->4 years 9 months<!--/VTURB_YEARS-->
+🎬 **Video Player Specialist & Lead** · VTurb · <!--VTURB_YEARS-->4 years 10 months<!--/VTURB_YEARS-->
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
